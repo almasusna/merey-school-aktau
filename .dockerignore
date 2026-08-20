@@ -1,0 +1,11 @@
+Dockerfile
+.dockerignore
+.git/
+.gitignore
+README.md
+CONTENT-NOTES.md
+**/*.md
+images/*.jpg
+!images/og.jpg
+logo.png
+**/* - Copy.*
